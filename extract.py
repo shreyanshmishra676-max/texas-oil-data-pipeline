@@ -9,7 +9,6 @@ np.random.seed(42)
 
 num_wells = 500
 
-# Generate realistic Texas well data
 data = {
     "well_id": [f"TX-{str(i).zfill(5)}" for i in range(1, num_wells + 1)],
     "api_number": [f"42-{np.random.randint(100,500)}-{np.random.randint(10000,99999)}" for _ in range(num_wells)],
@@ -27,7 +26,7 @@ data = {
 
 df = pd.DataFrame(data)
 
-# Save to CSV
+
 os.makedirs("data", exist_ok=True)
 df.to_csv("data/texas_wells.csv", index=False)
 

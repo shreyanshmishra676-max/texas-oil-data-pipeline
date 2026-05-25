@@ -36,31 +36,6 @@ This project simulates a real-world data engineering pipeline with the following
 
 ---
 
-## Project Structure# texas-oil-data-pipeline
-Python-based data pipeline project for extracting, cleaning, analyzing, and visualizing Texas RRC oil &amp; gas well production data.
-
-texas-oil-data-pipeline/
-│
-├── extract.py           # Data extraction script
-├── clean.py             # Data cleaning script
-├── analyze.py           # Data analysis script
-├── visualize.py         # Data visualization script
-│
-├── data/
-│   ├── texas_wells.csv          # Raw dataset
-│   ├── texas_wells_clean.csv    # Cleaned dataset
-│   ├── county_analysis.csv      # County-level analysis
-│   └── operator_analysis.csv    # Operator-level analysis
-│
-└── charts/
-├── production_by_county.png
-├── production_by_operator.png
-├── wells_per_year.png
-├── well_type_distribution.png
-└── oil_vs_gas_scatter.png
-
----
-
 ## Pipeline Concepts Demonstrated
 
 - **Data Ingestion** — sourcing and loading raw data
